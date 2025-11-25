@@ -55,3 +55,13 @@ HEADER
   ... // other user fields
 }
 ```
+
+## Working with [JMeter's components](https://jmeter.apache.org/usermanual/component_reference.html)
+* Sampler
+  * HTTP Request
+* Config Element
+  * HTTP Header Manager
+* Assertion
+  * JSON Assertion
+* Post-processor
+  * JSON Extractor
