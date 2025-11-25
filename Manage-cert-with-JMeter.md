@@ -15,4 +15,4 @@ $jmeter -Djavax.net.ssl.keyStore=/path/to/your/keystore.jks -Djavax.net.ssl.keyS
 ```
 
 ## 2. Add Keystore Configuration Element
-* Test Plan > Add > Config Element > Keystore Configuration
+* Test Plan > Add > Config Element > [Keystore Configuration](https://jmeter.apache.org/usermanual/component_reference.html#Keystore_Configuration)
