@@ -29,3 +29,28 @@ POST https://dummyjson.com/auth/login
   "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..." // refreshToken in response and cookies
 }
 ```
+
+## 2. Get current auth user
+### Request
+```
+GET https://dummyjson.com/auth/me
+
+HEADER
+- Authorization: Bearer /* YOUR_ACCESS_TOKEN_HERE from login process */'
+```
+
+### Response 
+* Http response code = 200
+* Content-type = application/json
+```
+{
+  "id": 1,
+  "username": "emilys",
+  "email": "emily.johnson@x.dummyjson.com",
+  "firstName": "Emily",
+  "lastName": "Johnson",
+  "gender": "female",
+  "image": "https://dummyjson.com/icon/emilys/128"
+  ... // other user fields
+}
+```
