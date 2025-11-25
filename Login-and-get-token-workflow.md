@@ -10,7 +10,7 @@ POST https://dummyjson.com/auth/login
 {
     "username": "emilys",
     "password": "emilyspass"
-  } 
+} 
 ```
 
 ### Response 
