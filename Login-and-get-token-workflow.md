@@ -5,6 +5,7 @@
 ## 1. Login
 
 ### Request
+* Content-type = application/json
 ```
 POST https://dummyjson.com/auth/login
 {
